@@ -1,0 +1,193 @@
+{
+  "engineering": [
+    {
+      "id": "eng_1",
+      "question": "What is the primary programming language taught in Computer Engineering at PSU?",
+      "options": ["Python", "Java", "C++", "JavaScript"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "engineering"
+    },
+    {
+      "id": "eng_2",
+      "question": "Which engineering discipline focuses on electrical circuits and systems?",
+      "options": [
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Electrical Engineering",
+        "Chemical Engineering"
+      ],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "engineering"
+    },
+    {
+      "id": "eng_3",
+      "question": "What does CPU stand for in computer engineering?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Processing Unit",
+        "Central Program Unit",
+        "Computer Program Unit"
+      ],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "engineering"
+    }
+  ],
+  "science": [
+    {
+      "id": "sci_1",
+      "question": "What is the chemical symbol for Gold?",
+      "options": ["Go", "Gd", "Au", "Ag"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "science"
+    },
+    {
+      "id": "sci_2",
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "science"
+    },
+    {
+      "id": "sci_3",
+      "question": "What is the smallest unit of matter?",
+      "options": ["Molecule", "Atom", "Electron", "Proton"],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "science"
+    }
+  ],
+  "liberal_arts": [
+    {
+      "id": "lib_1",
+      "question": "Who wrote the famous Thai novel 'Four Reigns'?",
+      "options": [
+        "Kukrit Pramoj",
+        "Mom Rajawongse Kukrit Pramoj",
+        "Mom Luang Boonlua Debyasuvarn",
+        "Siburapha"
+      ],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "liberal_arts"
+    },
+    {
+      "id": "lib_2",
+      "question": "What is the capital city of Thailand?",
+      "options": ["Chiang Mai", "Phuket", "Bangkok", "Hat Yai"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "liberal_arts"
+    },
+    {
+      "id": "lib_3",
+      "question": "Which language family does Thai belong to?",
+      "options": [
+        "Sino-Tibetan",
+        "Tai-Kadai",
+        "Austroasiatic",
+        "Indo-European"
+      ],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "liberal_arts"
+    }
+  ],
+  "management": [
+    {
+      "id": "mgmt_1",
+      "question": "What does ROI stand for in business?",
+      "options": [
+        "Return on Investment",
+        "Rate of Interest",
+        "Revenue over Income",
+        "Risk of Investment"
+      ],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "management"
+    },
+    {
+      "id": "mgmt_2",
+      "question": "Which of the following is a marketing mix element?",
+      "options": ["People", "Process", "Physical Evidence", "All of the above"],
+      "correctAnswer": 3,
+      "points": 100,
+      "category": "management"
+    },
+    {
+      "id": "mgmt_3",
+      "question": "What does SWOT analysis stand for?",
+      "options": [
+        "Strengths, Weaknesses, Opportunities, Threats",
+        "Systems, Work, Operations, Technology",
+        "Sales, Workforce, Operations, Targets",
+        "Strategy, Workflow, Objectives, Tactics"
+      ],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "management"
+    }
+  ],
+  "medicine": [
+    {
+      "id": "med_1",
+      "question": "What is the largest organ in the human body?",
+      "options": ["Heart", "Liver", "Brain", "Skin"],
+      "correctAnswer": 3,
+      "points": 100,
+      "category": "medicine"
+    },
+    {
+      "id": "med_2",
+      "question": "How many chambers does a human heart have?",
+      "options": ["2", "3", "4", "5"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "medicine"
+    },
+    {
+      "id": "med_3",
+      "question": "What is the normal human body temperature in Celsius?",
+      "options": ["35°C", "36°C", "37°C", "38°C"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "medicine"
+    }
+  ],
+  "general": [
+    {
+      "id": "campus_1",
+      "question": "What does PSU stand for?",
+      "options": [
+        "Prince of Songkla University",
+        "Public State University",
+        "Pacific Southern University",
+        "Professional Studies University"
+      ],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "general"
+    },
+    {
+      "id": "campus_2",
+      "question": "In which province is PSU Hat Yai campus located?",
+      "options": ["Songkhla", "Phuket", "Surat Thani", "Nakhon Si Thammarat"],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "general"
+    },
+    {
+      "id": "campus_3",
+      "question": "What is the main color of PSU's logo?",
+      "options": ["Blue", "Red", "Green", "Purple"],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "locations": [
+    {
+      "id": "main_gate",
+      "name": { "th": "ประตูหลัก", "en": "Main Gate" },
+      "type": "bus_stop",
+      "position": 0,
+      "effects": ["bus_pass_buff"],
+      "isSpecial": true,
+      "description": { "th": "จุดเริ่มต้นของการเดินทาง", "en": "Starting point of your journey" },
+      "image": "/images/locations/gates/main-gate.jpg"
+    },
+    {
+      "id": "normal_path_1",
+      "name": { "th": "ทางเดิน 1", "en": "Path 1" },
+      "type": "normal",
+      "position": 1,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-1.jpg"
+    },
+    {
+      "id": "dorm_1",
+      "name": { "th": "หอพักนักศึกษา 1", "en": "Student Dormitory 1" },
+      "type": "dorm",
+      "position": 2,
+      "effects": ["reduce_sleepiness", "double_dice_next_turn"],
+      "isSpecial": true,
+      "description": { "th": "พักผ่อนและเตรียมตัวสำหรับวันใหม่", "en": "Rest and prepare for a new day" },
+      "image": "/images/locations/dorms/dorm-1.jpg"
+    },
+    {
+      "id": "random_event_1",
+      "name": { "th": "เหตุการณ์สุ่ม 1", "en": "Random Event 1" },
+      "type": "random_event",
+      "position": 3,
+      "effects": ["random_event_trigger"],
+      "isSpecial": true,
+      "description": { "th": "เหตุการณ์ที่ไม่คาดคิด", "en": "Unexpected event" },
+      "image": "/images/locations/events/random-event-1.jpg"
+    },
+    {
+      "id": "engineering_canteen",
+      "name": { "th": "โรงอาหารวิศวกรรม", "en": "Engineering Canteen" },
+      "type": "canteen",
+      "position": 4,
+      "effects": ["reduce_hunger"],
+      "isSpecial": true,
+      "description": { "th": "อาหารอร่อยสำหรับนักศึกษาวิศวกรรม", "en": "Delicious food for engineering students" },
+      "image": "/images/locations/food/engineering-canteen.jpg"
+    },
+    {
+      "id": "engineering",
+      "name": { "th": "คณะวิศวกรรมศาสตร์", "en": "Faculty of Engineering" },
+      "type": "faculty",
+      "position": 5,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางของนวัตกรรมและเทคโนโลยี", "en": "Center of innovation and technology" },
+      "image": "/images/locations/faculties/engineering.jpg"
+    },
+    {
+      "id": "minigame_arcade",
+      "name": { "th": "ศูนย์เกมส์", "en": "Game Center" },
+      "type": "minigame",
+      "position": 6,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์เกมส์และกิจกรรมสนุกสนาน", "en": "Game center and fun activities" },
+      "image": "/images/locations/entertainment/minigame-arcade.jpg"
+    },
+    {
+      "id": "sports_complex",
+      "name": { "th": "อาคารกีฬา", "en": "Sports Complex" },
+      "type": "landmark",
+      "position": 7,
+      "effects": ["reduce_stress"],
+      "isSpecial": true,
+      "description": { "th": "ออกกำลังกายและกิจกรรมกีฬา", "en": "Exercise and sports activities" },
+      "image": "/images/locations/landmarks/sports-complex.jpg"
+    },
+    {
+      "id": "normal_path_2",
+      "name": { "th": "ทางเดิน 2", "en": "Path 2" },
+      "type": "normal",
+      "position": 8,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-2.jpg"
+    },
+    {
+      "id": "main_student_union",
+      "name": { "th": "อาคารกิจกรรมนักศึกษา", "en": "Student Union Building" },
+      "type": "student_union",
+      "position": 9,
+      "effects": ["reduce_stress"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางกิจกรรมนักศึกษา", "en": "Center of student activities" },
+      "image": "/images/locations/parks/main-student-union.jpg"
+    },
+    {
+      "id": "central_canteen",
+      "name": { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+      "type": "canteen",
+      "position": 10,
+      "effects": ["reduce_hunger"],
+      "isSpecial": true,
+      "description": { "th": "โรงอาหารหลักของมหาวิทยาลัย", "en": "Main university canteen" },
+      "image": "/images/locations/food/central-canteen.jpg"
+    },
+    {
+      "id": "random_event_2",
+      "name": { "th": "เหตุการณ์สุ่ม 2", "en": "Random Event 2" },
+      "type": "random_event",
+      "position": 11,
+      "effects": ["random_event_trigger"],
+      "isSpecial": true,
+      "description": { "th": "เหตุการณ์ที่ไม่คาดคิด", "en": "Unexpected event" },
+      "image": "/images/locations/events/random-event-2.jpg"
+    },
+    {
+      "id": "science_gate",
+      "name": { "th": "ประตูวิทยาศาสตร์", "en": "Science Gate" },
+      "type": "bus_stop",
+      "position": 12,
+      "effects": ["bus_pass_buff"],
+      "isSpecial": true,
+      "description": { "th": "ประตูทางเข้าด้านวิทยาศาสตร์", "en": "Science side entrance gate" },
+      "image": "/images/locations/gates/science-gate.jpg"
+    },
+    {
+      "id": "normal_path_3",
+      "name": { "th": "ทางเดิน 3", "en": "Path 3" },
+      "type": "normal",
+      "position": 13,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-3.jpg"
+    },
+    {
+      "id": "dorm_2",
+      "name": { "th": "หอพักนักศึกษา 2", "en": "Student Dormitory 2" },
+      "type": "dorm",
+      "position": 14,
+      "effects": ["reduce_sleepiness", "double_dice_next_turn"],
+      "isSpecial": true,
+      "description": { "th": "หอพักสำหรับนักศึกษา", "en": "Student accommodation" },
+      "image": "/images/locations/dorms/dorm-2.jpg"
+    },
+    {
+      "id": "botanical_garden",
+      "name": { "th": "สวนพฤกษศาสตร์", "en": "Botanical Garden" },
+      "type": "park",
+      "position": 15,
+      "effects": ["reduce_stress"],
+      "isSpecial": true,
+      "description": { "th": "สวนสวยสำหรับผ่อนคลาย", "en": "Beautiful garden for relaxation" },
+      "image": "/images/locations/parks/botanical-garden.jpg"
+    },
+    {
+      "id": "minigame_lab",
+      "name": { "th": "ห้องปฏิบัติการเกมส์", "en": "Game Lab" },
+      "type": "minigame",
+      "position": 16,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ห้องปฏิบัติการเกมส์และกิจกรรม", "en": "Game lab and activities" },
+      "image": "/images/locations/entertainment/minigame-lab.jpg"
+    },
+    {
+      "id": "clock_tower",
+      "name": { "th": "หอนาฬิกา", "en": "Clock Tower" },
+      "type": "landmark",
+      "position": 17,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "สัญลักษณ์ของมหาวิทยาลัย", "en": "University landmark symbol" },
+      "image": "/images/locations/landmarks/clock-tower.jpg"
+    },
+    {
+      "id": "central_park",
+      "name": { "th": "สวนกลาง", "en": "Central Park" },
+      "type": "park",
+      "position": 18,
+      "effects": ["reduce_stress"],
+      "isSpecial": true,
+      "description": { "th": "สวนกลางสำหรับพักผ่อน", "en": "Central park for relaxation" },
+      "image": "/images/locations/parks/central-park.jpg"
+    },
+    {
+      "id": "normal_path_4",
+      "name": { "th": "ทางเดิน 4", "en": "Path 4" },
+      "type": "normal",
+      "position": 19,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-4.jpg"
+    },
+    {
+      "id": "liberal_arts",
+      "name": { "th": "คณะศิลปศาสตร์", "en": "Faculty of Liberal Arts" },
+      "type": "faculty",
+      "position": 20,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางศิลปะและวัฒนธรรม", "en": "Center of arts and culture" },
+      "image": "/images/locations/faculties/liberal-arts.jpg"
+    },
+    {
+      "id": "library_cafe",
+      "name": { "th": "คาเฟ่ห้องสมุด", "en": "Library Cafe" },
+      "type": "coffee_shop",
+      "position": 21,
+      "effects": ["reduce_hunger"],
+      "isSpecial": true,
+      "description": { "th": "คาเฟ่ใกล้ห้องสมุด", "en": "Cafe near the library" },
+      "image": "/images/locations/food/library-cafe.jpg"
+    },
+    {
+      "id": "main_library",
+      "name": { "th": "ห้องสมุดกลาง", "en": "Main Library" },
+      "type": "library",
+      "position": 22,
+      "effects": ["reduce_sleepiness", "double_dice_next_turn"],
+      "isSpecial": true,
+      "description": { "th": "ห้องสมุดหลักของมหาวิทยาลัย", "en": "Main university library" },
+      "image": "/images/locations/libraries/main-library.jpg"
+    },
+    {
+      "id": "random_event_3",
+      "name": { "th": "เหตุการณ์สุ่ม 3", "en": "Random Event 3" },
+      "type": "random_event",
+      "position": 23,
+      "effects": ["random_event_trigger"],
+      "isSpecial": true,
+      "description": { "th": "เหตุการณ์ที่ไม่คาดคิด", "en": "Unexpected event" },
+      "image": "/images/locations/events/random-event-3.jpg"
+    },
+    {
+      "id": "student_cafe",
+      "name": { "th": "คาเฟ่นักศึกษา", "en": "Student Cafe" },
+      "type": "coffee_shop",
+      "position": 24,
+      "effects": ["reduce_hunger"],
+      "isSpecial": true,
+      "description": { "th": "คาเฟ่สำหรับนักศึกษา", "en": "Cafe for students" },
+      "image": "/images/locations/food/student-cafe.jpg"
+    },
+    {
+      "id": "main_auditorium",
+      "name": { "th": "หอประชุมใหญ่", "en": "Main Auditorium" },
+      "type": "landmark",
+      "position": 25,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "หอประชุมสำหรับงานใหญ่", "en": "Auditorium for major events" },
+      "image": "/images/locations/landmarks/main-auditorium.jpg"
+    },
+    {
+      "id": "normal_path_5",
+      "name": { "th": "ทางเดิน 5", "en": "Path 5" },
+      "type": "normal",
+      "position": 26,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-5.jpg"
+    },
+    {
+      "id": "science",
+      "name": { "th": "คณะวิทยาศาสตร์", "en": "Faculty of Science" },
+      "type": "faculty",
+      "position": 27,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางการวิจัยทางวิทยาศาสตร์", "en": "Center of scientific research" },
+      "image": "/images/locations/faculties/science.jpg"
+    },
+    {
+      "id": "science_library",
+      "name": { "th": "ห้องสมุดวิทยาศาสตร์", "en": "Science Library" },
+      "type": "library",
+      "position": 28,
+      "effects": ["reduce_sleepiness", "double_dice_next_turn"],
+      "isSpecial": true,
+      "description": { "th": "ห้องสมุดเฉพาะทางวิทยาศาสตร์", "en": "Specialized science library" },
+      "image": "/images/locations/libraries/science-library.jpg"
+    },
+    {
+      "id": "minigame_center",
+      "name": { "th": "ศูนย์กิจกรรมเกมส์", "en": "Activity Game Center" },
+      "type": "minigame",
+      "position": 29,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กิจกรรมเกมส์และความบันเทิง", "en": "Game activity and entertainment center" },
+      "image": "/images/locations/entertainment/minigame-center.jpg"
+    },
+    {
+      "id": "management",
+      "name": { "th": "คณะการจัดการ", "en": "Faculty of Management Sciences" },
+      "type": "faculty",
+      "position": 30,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางการเรียนรู้ด้านการจัดการ", "en": "Center of management learning" },
+      "image": "/images/locations/faculties/management.jpg"
+    },
+    {
+      "id": "campus_restaurant",
+      "name": { "th": "ร้านอาหารในมหาวิทยาลัย", "en": "Campus Restaurant" },
+      "type": "restaurant",
+      "position": 31,
+      "effects": ["reduce_hunger"],
+      "isSpecial": true,
+      "description": { "th": "ร้านอาหารคุณภาพในมหาวิทยาลัย", "en": "Quality restaurant in university" },
+      "image": "/images/locations/food/campus-restaurant.jpg"
+    },
+    {
+      "id": "random_event_4",
+      "name": { "th": "เหตุการณ์สุ่ม 4", "en": "Random Event 4" },
+      "type": "random_event",
+      "position": 32,
+      "effects": ["random_event_trigger"],
+      "isSpecial": true,
+      "description": { "th": "เหตุการณ์ที่ไม่คาดคิด", "en": "Unexpected event" },
+      "image": "/images/locations/events/random-event-4.jpg"
+    },
+    {
+      "id": "medicine",
+      "name": { "th": "คณะแพทยศาสตร์", "en": "Faculty of Medicine" },
+      "type": "faculty",
+      "position": 33,
+      "effects": ["minigame_trigger"],
+      "isSpecial": true,
+      "description": { "th": "ศูนย์กลางการศึกษาแพทยศาสตร์", "en": "Center of medical education" },
+      "image": "/images/locations/faculties/medicine.jpg"
+    },
+    {
+      "id": "normal_path_6",
+      "name": { "th": "ทางเดิน 6", "en": "Path 6" },
+      "type": "normal",
+      "position": 34,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-6.jpg"
+    },
+    {
+      "id": "engineering_gate",
+      "name": { "th": "ประตูวิศวกรรม", "en": "Engineering Gate" },
+      "type": "bus_stop",
+      "position": 35,
+      "effects": ["bus_pass_buff"],
+      "isSpecial": true,
+      "description": { "th": "ประตูทางเข้าด้านวิศวกรรม", "en": "Engineering side entrance gate" },
+      "image": "/images/locations/gates/engineering-gate.jpg"
+    },
+    {
+      "id": "dorm_3",
+      "name": { "th": "หอพักนักศึกษา 3", "en": "Student Dormitory 3" },
+      "type": "dorm",
+      "position": 36,
+      "effects": ["reduce_sleepiness", "double_dice_next_turn"],
+      "isSpecial": true,
+      "description": { "th": "หอพักสำหรับนักศึกษา", "en": "Student accommodation" },
+      "image": "/images/locations/dorms/dorm-3.jpg"
+    },
+    {
+      "id": "back_gate",
+      "name": { "th": "ประตูหลัง", "en": "Back Gate" },
+      "type": "bus_stop",
+      "position": 37,
+      "effects": ["bus_pass_buff"],
+      "isSpecial": true,
+      "description": { "th": "ประตูทางออกด้านหลัง", "en": "Back exit gate" },
+      "image": "/images/locations/gates/back-gate.jpg"
+    },
+    {
+      "id": "normal_path_7",
+      "name": { "th": "ทางเดิน 7", "en": "Path 7" },
+      "type": "normal",
+      "position": 38,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-7.jpg"
+    },
+    {
+      "id": "normal_path_8",
+      "name": { "th": "ทางเดิน 8", "en": "Path 8" },
+      "type": "normal",
+      "position": 39,
+      "effects": [],
+      "isSpecial": false,
+      "description": { "th": "ทางเดินธรรมดา", "en": "Regular pathway" },
+      "image": "/images/locations/paths/normal-path-8.jpg"
+    }
+  ],
+  "totalPositions": 40,
+  "boardInfo": {
+    "description": { 
+      "th": "แผนที่มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตหาดใหญ่", 
+      "en": "Prince of Songkla University, Hat Yai Campus Map" 
+    },
+    "startPosition": 0,
+    "isCircular": true
+  },
+  "locationTypes": {
+    "faculty": {
+      "icon": "�️",
+      "color": "#3B82F6",
+      "description": { "th": "คณะต่างๆ", "en": "Faculties" }
+    },
+    "canteen": {
+      "icon": "�️",
+      "color": "#EC4899",
+      "description": { "th": "โรงอาหาร", "en": "Canteens" }
+    },
+    "restaurant": {
+      "icon": "🍽️",
+      "color": "#EC4899",
+      "description": { "th": "ร้านอาหาร", "en": "Restaurants" }
+    },
+    "coffee_shop": {
+      "icon": "☕",
+      "color": "#EC4899",
+      "description": { "th": "คาเฟ่", "en": "Coffee Shops" }
+    },
+    "park": {
+      "icon": "🌳",
+      "color": "#10B981",
+      "description": { "th": "สวนสาธารณะ", "en": "Parks" }
+    },
+    "student_union": {
+      "icon": "�"",
+      "color": "#10B981",
+      "description": { "th": "อาคารกิจกรรมนักศึกษา", "en": "Student Union" }
+    },
+    "dorm": {
+      "icon": "�",
+      "color": "#8B5CF6",
+      "description": { "th": "หอพัก", "en": "Dormitories" }
+    },
+    "library": {
+      "icon": "�",
+      "color": "#8B5CF6",
+      "description": { "th": "ห้องสมุด", "en": "Libraries" }
+    },
+    "bus_stop": {
+      "icon": "🚌",
+      "color": "#6B7280",
+      "description": { "th": "ป้ายรถเมล์", "en": "Bus Stops" }
+    },
+    "landmark": {
+      "icon": "🗼",
+      "color": "#F59E0B",
+      "description": { "th": "สถานที่สำคัญ", "en": "Landmarks" }
+    },
+    "minigame": {
+      "icon": "🎮",
+      "color": "#F97316",
+      "description": { "th": "เกมส์", "en": "Minigames" }
+    },
+    "random_event": {
+      "icon": "🎲",
+      "color": "#EF4444",
+      "description": { "th": "เหตุการณ์สุ่ม", "en": "Random Events" }
+    },
+    "normal": {
+      "icon": "📍",
+      "color": "#9CA3AF",
+      "description": { "th": "ทางเดินธรรมดา", "en": "Normal Path" }
+    }
+  }
+}

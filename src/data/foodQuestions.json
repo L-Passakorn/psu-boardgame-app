@@ -1,0 +1,111 @@
+{
+  "central_canteen": [
+    {
+      "id": "food_1",
+      "question": "Which shop in the canteen sells this delicious Pad Thai?",
+      "image": "/images/food/pad-thai.jpg",
+      "options": ["Noodle Corner", "Thai Taste", "Mama Kitchen", "Street Food Stall"],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "food_2", 
+      "question": "Where can you find this crispy Fried Chicken in the canteen?",
+      "image": "/images/food/fried-chicken.jpg",
+      "options": ["KFC Corner", "Crispy Delight", "Chicken House", "Golden Crisp"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "food_3",
+      "question": "Which stall serves this refreshing Som Tam (Papaya Salad)?",
+      "image": "/images/food/som-tam.jpg", 
+      "options": ["Isaan Kitchen", "Spicy Corner", "Fresh Salad Bar", "Thai Garden"],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "food_4",
+      "question": "Where can you buy this sweet Mango Sticky Rice?",
+      "image": "/images/food/mango-sticky-rice.jpg",
+      "options": ["Dessert Paradise", "Sweet Dreams", "Thai Sweets", "Fruit Heaven"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "food"
+    }
+  ],
+  "engineering_canteen": [
+    {
+      "id": "eng_food_1",
+      "question": "Which shop in Engineering Canteen serves this spicy Tom Yum soup?",
+      "image": "/images/food/tom-yum.jpg",
+      "options": ["Soup Station", "Thai Kitchen", "Spicy Bowl", "Noodle House"],
+      "correctAnswer": 2,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "eng_food_2",
+      "question": "Where can you get this fresh Grilled Fish in Engineering Canteen?",
+      "image": "/images/food/grilled-fish.jpg",
+      "options": ["Sea Food Corner", "Grill Master", "Fish Market", "Ocean Taste"],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "food"
+    }
+  ],
+  "library_cafe": [
+    {
+      "id": "cafe_1",
+      "question": "Which coffee shop serves this perfect Iced Coffee?",
+      "image": "/images/food/iced-coffee.jpg",
+      "options": ["Cafe Mocha", "Coffee Bean", "Brew Master", "Campus Cafe"],
+      "correctAnswer": 3,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "cafe_2",
+      "question": "Where can you find this delicious Croissant in the library area?",
+      "image": "/images/food/croissant.jpg",
+      "options": ["French Corner", "Bakery Delight", "Morning Bread", "Study Snacks"],
+      "correctAnswer": 3,
+      "points": 100,
+      "category": "food"
+    }
+  ],
+  "student_cafe": [
+    {
+      "id": "student_cafe_1",
+      "question": "Which shop in Student Cafe makes this creamy Bubble Tea?",
+      "image": "/images/food/bubble-tea.jpg",
+      "options": ["Bubble World", "Tea Time", "Sweet Drinks", "Campus Bubble"],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "food"
+    }
+  ],
+  "campus_restaurant": [
+    {
+      "id": "restaurant_1",
+      "question": "Which restaurant serves this premium Steak?",
+      "image": "/images/food/steak.jpg",
+      "options": ["Grill House", "Premium Dining", "Steak Corner", "Fine Food"],
+      "correctAnswer": 1,
+      "points": 100,
+      "category": "food"
+    },
+    {
+      "id": "restaurant_2",
+      "question": "Where can you order this Italian Pasta in the campus restaurant?",
+      "image": "/images/food/pasta.jpg",
+      "options": ["Italian Corner", "Pasta Palace", "European Kitchen", "Noodle World"],
+      "correctAnswer": 0,
+      "points": 100,
+      "category": "food"
+    }
+  ]
+}

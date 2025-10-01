@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "next": "Next",
+    "previous": "Previous",
+    "start": "Start",
+    "finish": "Finish"
+  },
+  "game": {
+    "title": "Campus Chaos: The Semester Survival",
+    "subtitle": "PSU Hat Yai Campus Adventure",
+    "newGame": "New Game",
+    "howToPlay": "How to Play",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "setup": {
+    "playerRegistration": "Player Registration",
+    "playerName": "Player Name",
+    "playerColor": "Player Color",
+    "addPlayer": "Add Player",
+    "removePlayer": "Remove Player",
+    "totalTurns": "Total Turns",
+    "startGame": "Start Game",
+    "minPlayers": "Minimum 2 players required",
+    "maxPlayers": "Maximum 8 players allowed"
+  },
+  "gameplay": {
+    "turn": "Turn",
+    "player": "Player",
+    "rollDice": "Roll Dice",
+    "selectDestination": "Select Destination",
+    "moveToLocation": "Move to Location",
+    "endTurn": "End Turn",
+    "currentPosition": "Current Position",
+    "availableLocations": "Available Locations",
+    "withinRange": "Within Range",
+    "outOfRange": "Out of Range",
+    "distance": "Distance",
+    "chooseDestination": "Choose Your Destination",
+    "rolled": "Rolled",
+    "chooseAnyLocation": "Choose any location within range"
+  },
+  "stats": {
+    "hunger": "Hunger",
+    "stress": "Stress",
+    "sleepiness": "Sleepiness",
+    "universityLifePoints": "University Life Points",
+    "buffs": "Buffs",
+    "debuffs": "Debuffs"
+  },
+  "locations": {
+    "searchPlaceholder": "Search locations... (English or Thai)",
+    "noResults": "No locations found matching your search",
+    "categories": {
+      "all": "All Locations",
+      "faculty": "Faculties",
+      "food": "Food & Drink",
+      "study": "Study Areas",
+      "recreation": "Recreation",
+      "transport": "Transport",
+      "minigame": "Minigames",
+      "event": "Events"
+    },
+    "types": {
+      "faculty": "Faculty",
+      "canteen": "Canteen",
+      "restaurant": "Restaurant",
+      "coffee_shop": "Coffee Shop",
+      "park": "Park",
+      "student_union": "Student Union",
+      "dorm": "Dormitory",
+      "library": "Library",
+      "bus_stop": "Bus Stop",
+      "landmark": "Landmark",
+      "minigame": "Minigame",
+      "random_event": "Random Event",
+      "normal": "Normal Path"
+    }
+  },
+  "minigames": {
+    "eyeSpyPSU": "Eye Spy PSU",
+    "gourmetGuru": "Gourmet Guru",
+    "psuTrivia": "PSU Trivia",
+    "emojiDecoder": "Emoji Decoder",
+    "timeRemaining": "Time Remaining",
+    "score": "Score",
+    "correct": "Correct!",
+    "incorrect": "Incorrect!",
+    "timeUp": "Time's Up!",
+    "submitAnswer": "Submit Answer",
+    "nextQuestion": "Next Question",
+    "gameComplete": "Game Complete",
+    "finalScore": "Final Score"
+  },
+  "rewards": {
+    "congratulations": "Congratulations!",
+    "youWon": "You Won!",
+    "spinWheel": "Spin the Reward Wheel",
+    "youReceived": "You Received"
+  },
+  "punishments": {
+    "ohNo": "Oh No!",
+    "youLost": "You Lost!",
+    "spinWheel": "Spin the Punishment Wheel",
+    "youReceived": "You Received"
+  },
+  "effects": {
+    "reduceHunger": "Reduce Hunger",
+    "reduceStress": "Reduce Stress",
+    "reduceSleepiness": "Reduce Sleepiness",
+    "minigameTrigger": "Minigame Trigger",
+    "busPassBuff": "Bus Pass",
+    "doubleDiceNextTurn": "Double Dice Next Turn",
+    "randomEventTrigger": "Random Event"
+  },
+  "missions": {
+    "yourMissions": "Your Missions",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "notStarted": "Not Started",
+    "bonusPoints": "Bonus Points"
+  },
+  "legend": {
+    "title": "Legend",
+    "availableInRange": "Available & In Range",
+    "inRange": "In Range",
+    "outOfRange": "Out of Range",
+    "specialLocation": "Special Location"
+  }
+}

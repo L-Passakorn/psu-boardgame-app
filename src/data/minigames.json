@@ -1,0 +1,372 @@
+{
+  "eyeSpyPSU": [
+    {
+      "id": "library_entrance",
+      "image": "/images/minigames/library_crop.jpg",
+      "correctAnswer": { "th": "ห้องสมุด", "en": "Library" },
+      "options": [
+        { "th": "ห้องสมุด", "en": "Library" },
+        { "th": "อาคารเรียน", "en": "Academic Building" },
+        { "th": "หอประชุม", "en": "Auditorium" },
+        { "th": "อาคารกิจกรรม", "en": "Activity Building" }
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "clock_tower_detail",
+      "image": "/images/minigames/clock_tower_crop.jpg",
+      "correctAnswer": { "th": "หอนาฬิกา", "en": "Clock Tower" },
+      "options": [
+        { "th": "อาคารเรียน", "en": "Academic Building" },
+        { "th": "หอนาฬิกา", "en": "Clock Tower" },
+        { "th": "หอประชุม", "en": "Auditorium" },
+        { "th": "อาคารกิจกรรม", "en": "Activity Building" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "engineering_building",
+      "image": "/images/minigames/engineering_crop.jpg",
+      "correctAnswer": {
+        "th": "คณะวิศวกรรมศาสตร์",
+        "en": "Faculty of Engineering"
+      },
+      "options": [
+        { "th": "คณะวิทยาศาสตร์", "en": "Faculty of Science" },
+        { "th": "คณะวิศวกรรมศาสตร์", "en": "Faculty of Engineering" },
+        { "th": "คณะการจัดการ", "en": "Faculty of Management" },
+        { "th": "คณะแพทยศาสตร์", "en": "Faculty of Medicine" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sports_complex_detail",
+      "image": "/images/minigames/sports_crop.jpg",
+      "correctAnswer": { "th": "อาคารกีฬา", "en": "Sports Complex" },
+      "options": [
+        { "th": "อาคารกีฬา", "en": "Sports Complex" },
+        { "th": "สวนสาธารณะ", "en": "Public Park" },
+        { "th": "อาคารกิจกรรม", "en": "Activity Building" },
+        { "th": "หอประชุม", "en": "Auditorium" }
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "gourmetGuru": [
+    {
+      "id": "pad_thai_canteen",
+      "image": "/images/minigames/pad_thai_crop.jpg",
+      "correctAnswer": { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+      "options": [
+        { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+        { "th": "โรงอาหารวิศวกรรม", "en": "Engineering Canteen" },
+        { "th": "คาเฟ่ห้องสมุด", "en": "Library Cafe" },
+        { "th": "ร้านอาหารในมหาวิทยาลัย", "en": "Campus Restaurant" }
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "coffee_library_cafe",
+      "image": "/images/minigames/coffee_crop.jpg",
+      "correctAnswer": { "th": "คาเฟ่ห้องสมุด", "en": "Library Cafe" },
+      "options": [
+        { "th": "คาเฟ่นักศึกษา", "en": "Student Cafe" },
+        { "th": "คาเฟ่ห้องสมุด", "en": "Library Cafe" },
+        { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+        { "th": "ร้านอาหารในมหาวิทยาลัย", "en": "Campus Restaurant" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "som_tam_engineering",
+      "image": "/images/minigames/som_tam_crop.jpg",
+      "correctAnswer": {
+        "th": "โรงอาหารวิศวกรรม",
+        "en": "Engineering Canteen"
+      },
+      "options": [
+        { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+        { "th": "โรงอาหารวิศวกรรม", "en": "Engineering Canteen" },
+        { "th": "ร้านอาหารในมหาวิทยาลัย", "en": "Campus Restaurant" },
+        { "th": "คาเฟ่นักศึกษา", "en": "Student Cafe" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "steak_restaurant",
+      "image": "/images/minigames/steak_crop.jpg",
+      "correctAnswer": {
+        "th": "ร้านอาหารในมหาวิทยาลัย",
+        "en": "Campus Restaurant"
+      },
+      "options": [
+        { "th": "โรงอาหารกลาง", "en": "Central Canteen" },
+        { "th": "โรงอาหารวิศวกรรม", "en": "Engineering Canteen" },
+        { "th": "ร้านอาหารในมหาวิทยาลัย", "en": "Campus Restaurant" },
+        { "th": "คาเฟ่ห้องสมุด", "en": "Library Cafe" }
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "psuTrivia": [
+    {
+      "id": "founding_year",
+      "question": {
+        "th": "มหาวิทยาลัยสงขลานครินทร์ก่อตั้งเมื่อปีใด",
+        "en": "When was Prince of Songkla University founded?"
+      },
+      "options": [
+        { "th": "พ.ศ. 2510", "en": "1967" },
+        { "th": "พ.ศ. 2511", "en": "1968" },
+        { "th": "พ.ศ. 2512", "en": "1969" },
+        { "th": "พ.ศ. 2513", "en": "1970" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "campus_location",
+      "question": {
+        "th": "วิทยาเขตหาดใหญ่ตั้งอยู่ในจังหวัดใด",
+        "en": "In which province is the Hat Yai campus located?"
+      },
+      "options": [
+        { "th": "สงขลา", "en": "Songkhla" },
+        { "th": "นครศรีธรรมราช", "en": "Nakhon Si Thammarat" },
+        { "th": "ปัตตานี", "en": "Pattani" },
+        { "th": "ยะลา", "en": "Yala" }
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "university_symbol",
+      "question": {
+        "th": "สัญลักษณ์ของมหาวิทยาลัยสงขลานครินทร์คืออะไร",
+        "en": "What is the symbol of Prince of Songkla University?"
+      },
+      "options": [
+        { "th": "ช้าง", "en": "Elephant" },
+        { "th": "หงส์", "en": "Swan" },
+        { "th": "เสือ", "en": "Tiger" },
+        { "th": "นาค", "en": "Naga" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "first_faculty",
+      "question": {
+        "th": "คณะแรกที่ก่อตั้งในมหาวิทยาลัยสงขลานครินทร์คือคณะใด",
+        "en": "What was the first faculty established at Prince of Songkla University?"
+      },
+      "options": [
+        { "th": "คณะวิศวกรรมศาสตร์", "en": "Faculty of Engineering" },
+        { "th": "คณะแพทยศาสตร์", "en": "Faculty of Medicine" },
+        { "th": "คณะศิลปศาสตร์", "en": "Faculty of Liberal Arts" },
+        { "th": "คณะวิทยาศาสตร์", "en": "Faculty of Science" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "university_motto",
+      "question": {
+        "th": "คำขวัญของมหาวิทยาลัยสงขลานครินทร์คืออะไร",
+        "en": "What is the motto of Prince of Songkla University?"
+      },
+      "options": [
+        {
+          "th": "ความรู้ คุณธรรม เพื่อสังคม",
+          "en": "Knowledge, Virtue, for Society"
+        },
+        { "th": "วิชาการ วิจัย บริการ", "en": "Academic, Research, Service" },
+        {
+          "th": "ปัญญา ธรรม เพื่อแผ่นดิน",
+          "en": "Wisdom, Dharma, for the Nation"
+        },
+        {
+          "th": "การศึกษา คุณภาพ เพื่อชาติ",
+          "en": "Education, Quality, for the Nation"
+        }
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "emojiDecoder": [
+    {
+      "id": "library_books",
+      "emojis": "📚📖🏛️",
+      "correctAnswer": { "th": "ห้องสมุด", "en": "Library" },
+      "hint": {
+        "th": "สถานที่สำหรับอ่านหนังสือและค้นคว้า",
+        "en": "A place for reading books and research"
+      },
+      "options": [
+        { "th": "ห้องสมุด", "en": "Library" },
+        { "th": "ห้องเรียน", "en": "Classroom" },
+        { "th": "หอประชุม", "en": "Auditorium" },
+        { "th": "อาคารกิจกรรม", "en": "Activity Building" }
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "canteen_food",
+      "emojis": "🍽️🍚🏢",
+      "correctAnswer": { "th": "โรงอาหาร", "en": "Canteen" },
+      "hint": {
+        "th": "สถานที่สำหรับรับประทานอาหาร",
+        "en": "A place for eating meals"
+      },
+      "options": [
+        { "th": "ร้านอาหาร", "en": "Restaurant" },
+        { "th": "โรงอาหาร", "en": "Canteen" },
+        { "th": "คาเฟ่", "en": "Cafe" },
+        { "th": "ห้องครัว", "en": "Kitchen" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sports_exercise",
+      "emojis": "🏃‍♂️⚽🏀",
+      "correctAnswer": { "th": "อาคารกีฬา", "en": "Sports Complex" },
+      "hint": {
+        "th": "สถานที่สำหรับออกกำลังกายและเล่นกีฬา",
+        "en": "A place for exercise and sports"
+      },
+      "options": [
+        { "th": "สนามกีฬา", "en": "Sports Field" },
+        { "th": "อาคารกีฬา", "en": "Sports Complex" },
+        { "th": "ยิม", "en": "Gym" },
+        { "th": "สระว่ายน้ำ", "en": "Swimming Pool" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "bus_transport",
+      "emojis": "🚌🚏🎫",
+      "correctAnswer": { "th": "ป้ายรถเมล์", "en": "Bus Stop" },
+      "hint": {
+        "th": "สถานที่รอรถประจำทาง",
+        "en": "A place to wait for public transport"
+      },
+      "options": [
+        { "th": "ป้ายรถเมล์", "en": "Bus Stop" },
+        { "th": "สถานีรถไฟ", "en": "Train Station" },
+        { "th": "ท่าเรือ", "en": "Pier" },
+        { "th": "สนามบิน", "en": "Airport" }
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "dorm_sleep",
+      "emojis": "🏠😴🛏️",
+      "correctAnswer": { "th": "หอพัก", "en": "Dormitory" },
+      "hint": {
+        "th": "สถานที่สำหรับพักอาศัยของนักศึกษา",
+        "en": "A place for students to live"
+      },
+      "options": [
+        { "th": "บ้าน", "en": "House" },
+        { "th": "หอพัก", "en": "Dormitory" },
+        { "th": "โรงแรม", "en": "Hotel" },
+        { "th": "อพาร์ตเมนต์", "en": "Apartment" }
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "park_nature",
+      "emojis": "🌳🌸🦋",
+      "correctAnswer": { "th": "สวนสาธารณะ", "en": "Park" },
+      "hint": {
+        "th": "สถานที่สำหรับพักผ่อนและเดินเล่น",
+        "en": "A place for relaxation and walking"
+      },
+      "options": [
+        { "th": "ป่า", "en": "Forest" },
+        { "th": "สวนสาธารณะ", "en": "Park" },
+        { "th": "สวนพฤกษศาสตร์", "en": "Botanical Garden" },
+        { "th": "สวนดอกไม้", "en": "Flower Garden" }
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "rewards": [
+    {
+      "id": "extra_points",
+      "type": "points",
+      "value": 50,
+      "name": { "th": "คะแนนพิเศษ", "en": "Bonus Points" },
+      "description": {
+        "th": "ได้รับคะแนนพิเศษ 50 คะแนน",
+        "en": "Receive 50 bonus points"
+      }
+    },
+    {
+      "id": "double_dice",
+      "type": "buff",
+      "duration": 1,
+      "name": { "th": "ลูกเต๋าคู่", "en": "Double Dice" },
+      "description": {
+        "th": "ทอยลูกเต๋า 2 ครั้งในเทิร์นถัดไป",
+        "en": "Roll dice twice next turn"
+      }
+    },
+    {
+      "id": "hunger_restore",
+      "type": "stat_restore",
+      "stat": "hunger",
+      "value": 3,
+      "name": { "th": "อิ่มท้อง", "en": "Full Stomach" },
+      "description": {
+        "th": "ลดความหิว 3 ระดับ",
+        "en": "Reduce hunger by 3 levels"
+      }
+    },
+    {
+      "id": "stress_relief",
+      "type": "stat_restore",
+      "stat": "stress",
+      "value": 2,
+      "name": { "th": "ผ่อนคลาย", "en": "Stress Relief" },
+      "description": {
+        "th": "ลดความเครียด 2 ระดับ",
+        "en": "Reduce stress by 2 levels"
+      }
+    }
+  ],
+  "punishments": [
+    {
+      "id": "lose_points",
+      "type": "points",
+      "value": -25,
+      "name": { "th": "เสียคะแนน", "en": "Lose Points" },
+      "description": { "th": "เสียคะแนน 25 คะแนน", "en": "Lose 25 points" }
+    },
+    {
+      "id": "skip_turn",
+      "type": "debuff",
+      "duration": 1,
+      "name": { "th": "พักเทิร์น", "en": "Skip Turn" },
+      "description": { "th": "พักเทิร์นถัดไป", "en": "Skip next turn" }
+    },
+    {
+      "id": "increase_hunger",
+      "type": "stat_penalty",
+      "stat": "hunger",
+      "value": 2,
+      "name": { "th": "หิวมากขึ้น", "en": "More Hungry" },
+      "description": {
+        "th": "เพิ่มความหิว 2 ระดับ",
+        "en": "Increase hunger by 2 levels"
+      }
+    },
+    {
+      "id": "increase_stress",
+      "type": "stat_penalty",
+      "stat": "stress",
+      "value": 1,
+      "name": { "th": "เครียดมากขึ้น", "en": "More Stressed" },
+      "description": {
+        "th": "เพิ่มความเครียด 1 ระดับ",
+        "en": "Increase stress by 1 level"
+      }
+    }
+  ]
+}

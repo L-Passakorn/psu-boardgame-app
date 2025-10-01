@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "กำลังโหลด...",
+    "error": "ข้อผิดพลาด",
+    "retry": "ลองใหม่",
+    "cancel": "ยกเลิก",
+    "confirm": "ยืนยัน",
+    "close": "ปิด",
+    "search": "ค้นหา",
+    "filter": "กรอง",
+    "all": "ทั้งหมด",
+    "next": "ถัดไป",
+    "previous": "ก่อนหน้า",
+    "start": "เริ่ม",
+    "finish": "จบ"
+  },
+  "game": {
+    "title": "Campus Chaos: The Semester Survival",
+    "subtitle": "การผจญภัยในมหาวิทยาลัยสงขลานครินทร์ วิทยาเขตหาดใหญ่",
+    "newGame": "เกมใหม่",
+    "howToPlay": "วิธีเล่น",
+    "settings": "การตั้งค่า",
+    "language": "ภาษา"
+  },
+  "setup": {
+    "playerRegistration": "ลงทะเบียนผู้เล่น",
+    "playerName": "ชื่อผู้เล่น",
+    "playerColor": "สีของผู้เล่น",
+    "addPlayer": "เพิ่มผู้เล่น",
+    "removePlayer": "ลบผู้เล่น",
+    "totalTurns": "จำนวนเทิร์นทั้งหมด",
+    "startGame": "เริ่มเกม",
+    "minPlayers": "ต้องมีผู้เล่นอย่างน้อย 2 คน",
+    "maxPlayers": "ผู้เล่นได้สูงสุด 8 คน"
+  },
+  "gameplay": {
+    "turn": "เทิร์น",
+    "player": "ผู้เล่น",
+    "rollDice": "ทอยลูกเต๋า",
+    "selectDestination": "เลือกจุดหมาย",
+    "moveToLocation": "ไปยังสถานที่",
+    "endTurn": "จบเทิร์น",
+    "currentPosition": "ตำแหน่งปัจจุบัน",
+    "availableLocations": "สถานที่ที่เข้าถึงได้",
+    "withinRange": "อยู่ในระยะ",
+    "outOfRange": "นอกระยะ",
+    "distance": "ระยะทาง",
+    "chooseDestination": "เลือกจุดหมายของคุณ",
+    "rolled": "ทอยได้",
+    "chooseAnyLocation": "เลือกสถานที่ใดก็ได้ในระยะที่กำหนด"
+  },
+  "stats": {
+    "hunger": "ความหิว",
+    "stress": "ความเครียด",
+    "sleepiness": "ความง่วงนอน",
+    "universityLifePoints": "คะแนนชีวิตมหาวิทยาลัย",
+    "buffs": "ผลดี",
+    "debuffs": "ผลเสีย"
+  },
+  "locations": {
+    "searchPlaceholder": "ค้นหาสถานที่... (ภาษาไทยหรือภาษาอังกฤษ)",
+    "noResults": "ไม่พบสถานที่ที่ตรงกับการค้นหา",
+    "categories": {
+      "all": "สถานที่ทั้งหมด",
+      "faculty": "คณะต่างๆ",
+      "food": "อาหารและเครื่องดื่ม",
+      "study": "พื้นที่การศึกษา",
+      "recreation": "พื้นที่พักผ่อน",
+      "transport": "การขนส่ง",
+      "minigame": "เกมส์",
+      "event": "เหตุการณ์"
+    },
+    "types": {
+      "faculty": "คณะ",
+      "canteen": "โรงอาหาร",
+      "restaurant": "ร้านอาหาร",
+      "coffee_shop": "คาเฟ่",
+      "park": "สวนสาธารณะ",
+      "student_union": "อาคารกิจกรรมนักศึกษา",
+      "dorm": "หอพัก",
+      "library": "ห้องสมุด",
+      "bus_stop": "ป้ายรถเมล์",
+      "landmark": "สถานที่สำคัญ",
+      "minigame": "เกมส์",
+      "random_event": "เหตุการณ์สุ่ม",
+      "normal": "ทางเดินธรรมดา"
+    }
+  },
+  "minigames": {
+    "eyeSpyPSU": "มองหาสถานที่ PSU",
+    "gourmetGuru": "เซียนอาหาร",
+    "psuTrivia": "ทริเวีย PSU",
+    "emojiDecoder": "ถอดรหัสอีโมจิ",
+    "timeRemaining": "เวลาที่เหลือ",
+    "score": "คะแนน",
+    "correct": "ถูกต้อง!",
+    "incorrect": "ผิด!",
+    "timeUp": "หมดเวลา!",
+    "submitAnswer": "ส่งคำตอบ",
+    "nextQuestion": "คำถามถัดไป",
+    "gameComplete": "เกมจบแล้ว",
+    "finalScore": "คะแนนรวม"
+  },
+  "rewards": {
+    "congratulations": "ยินดีด้วย!",
+    "youWon": "คุณชนะ!",
+    "spinWheel": "หมุนวงล้อรางวัล",
+    "youReceived": "คุณได้รับ"
+  },
+  "punishments": {
+    "ohNo": "โอ้ไม่!",
+    "youLost": "คุณแพ้!",
+    "spinWheel": "หมุนวงล้อลงโทษ",
+    "youReceived": "คุณได้รับ"
+  },
+  "effects": {
+    "reduceHunger": "ลดความหิว",
+    "reduceStress": "ลดความเครียด",
+    "reduceSleepiness": "ลดความง่วงนอน",
+    "minigameTrigger": "เริ่มเกมส์",
+    "busPassBuff": "บัตรโดยสารรถเมล์",
+    "doubleDiceNextTurn": "ทอยลูกเต๋าสองครั้งในเทิร์นถัดไป",
+    "randomEventTrigger": "เหตุการณ์สุ่ม"
+  },
+  "missions": {
+    "yourMissions": "ภารกิจของคุณ",
+    "completed": "เสร็จสิ้น",
+    "inProgress": "กำลังดำเนินการ",
+    "notStarted": "ยังไม่เริ่ม",
+    "bonusPoints": "คะแนนโบนัส"
+  },
+  "legend": {
+    "title": "คำอธิบาย",
+    "availableInRange": "เข้าถึงได้และอยู่ในระยะ",
+    "inRange": "อยู่ในระยะ",
+    "outOfRange": "นอกระยะ",
+    "specialLocation": "สถานที่พิเศษ"
+  }
+}
